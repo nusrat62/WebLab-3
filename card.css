@@ -1,0 +1,78 @@
+/* Container */
+.boxCon {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+    padding: 50px;
+    min-height: 100vh;
+    background-color: #1e1e2f;
+}
+
+/* Card Box */
+.box {
+    background: linear-gradient(145deg, #2b2b3a, #3b3b50);
+    color: #fff;
+    width: 260px;
+    height: 360px;
+    border-radius: 20px;
+    padding: 25px 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    transition: all 0.4s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.box:hover {
+    transform: translateY(-15px) rotate(-1deg);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.6);
+}
+
+/* Circle Icon */
+.circle {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background: radial-gradient(circle at top left, #ff6a00, #ee0979);
+    margin: 0 auto 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* Card Title */
+.box h3 {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+/* Card Description */
+.box p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #dcdcdc;
+    flex-grow: 1;
+}
+
+/* Button */
+.box button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 50px;
+    background: linear-gradient(to right, #ff6a00, #ee0979);
+    color: #fff;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.box button:hover {
+    background: linear-gradient(to left, #ff6a00, #ee0979);
+    transform: scale(1.1);
+}
